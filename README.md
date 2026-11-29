@@ -82,6 +82,9 @@ bash scripts/2_deploy_docker_compose.bash -y
 ### **narrow_corridor**
 ![](https://raw.githubusercontent.com/cardboardcode/rmf_gym_lite/media/assets/narrow_corridor.gif)
 
+### **anarchy**
+![](https://raw.githubusercontent.com/cardboardcode/rmf_gym_lite/media/assets/anarchy.gif)
+
 
 ## **Maintainer(s)**
 - [cardboardcode](https://github.com/cardboardcode)

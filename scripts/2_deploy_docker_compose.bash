@@ -5,7 +5,7 @@ export DISPLAY=${DISPLAY:-:0}
 # export WS_URL="ws://${HOST_IP}:8000"
 
 export WS_URL="ws://localhost:8000"
-export HEADLESS=true
+export HEADLESS=false
 
 set -euo pipefail
 

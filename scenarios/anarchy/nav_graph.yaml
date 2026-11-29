@@ -1,4 +1,4 @@
-building_name: anarchy_19
+building_name: anarchy
 doors: {}
 levels:
   L1:
@@ -1176,7 +1176,7 @@ levels:
       - {is_charger: false, mutex: 9_a, name: 9_a}
     - - 3.4564254900565743
       - -13.370374523595592
-      - {is_charger: true, mutex: 0_j, name: 0_j}
+      - {is_charger: false, mutex: 0_j, name: 0_j}
     - - 5.182990461240366
       - -13.370374523595592
       - {mutex: 1_j, name: 1_j}
@@ -1206,7 +1206,7 @@ levels:
       - {mutex: 9_j, name: 9_j}
     - - 3.4564254900565743
       - -2.469440047276298
-      - {is_charger: true, mutex: 0_b, name: 0_b}
+      - {is_charger: false, mutex: 0_b, name: 0_b}
     - - 5.182990461240366
       - -2.469440047276298
       - {mutex: 1, name: ''}
@@ -1266,7 +1266,7 @@ levels:
       - {mutex: 9_c, name: 9_c}
     - - 3.4564254900565743
       - -5.263931244372674
-      - {is_charger: true, mutex: 0_d, name: 0_d}
+      - {is_charger: false, mutex: 0_d, name: 0_d}
     - - 5.182990461240366
       - -5.263549280624354
       - {mutex: 17, name: ''}
@@ -1326,7 +1326,7 @@ levels:
       - {mutex: 9_e, name: 9_e}
     - - 3.4564254900565743
       - -8.001172293610432
-      - {is_charger: true, mutex: 0_f, name: 0_f}
+      - {is_charger: false, mutex: 0_f, name: 0_f}
     - - 5.182990461240366
       - -8.000399483235924
       - {mutex: 33, name: ''}
@@ -1386,7 +1386,7 @@ levels:
       - {mutex: 9_g, name: 9_g}
     - - 3.4564254900565743
       - -10.67524719832955
-      - {is_charger: true, mutex: 0_h, name: 0_h}
+      - {is_charger: false, mutex: 0_h, name: 0_h}
     - - 5.182990461240366
       - -10.674216784496874
       - {mutex: 49, name: ''}
@@ -1449,25 +1449,25 @@ levels:
       - {is_charger: true, mutex: 1_k, name: 1_k}
     - - 6.963518915471653
       - -14.658542823364899
-      - {is_charger: true, mutex: 2_k, name: 2_k}
+      - {is_charger: false, mutex: 2_k, name: 2_k}
     - - 8.86774144401345
       - -14.658542823364899
       - {is_charger: true, mutex: 3_k, name: 3_k}
     - - 10.59431529807511
       - -14.658542823364899
-      - {is_charger: true, mutex: 4_k, name: 4_k}
+      - {is_charger: false, mutex: 4_k, name: 4_k}
     - - 12.57354484733346
       - -14.658542823364899
       - {is_charger: true, mutex: 5_k, name: 5_k}
     - - 14.51067843837583
       - -14.658542823364899
-      - {is_charger: true, mutex: 6_k, name: 6_k}
+      - {is_charger: false, mutex: 6_k, name: 6_k}
     - - 16.405689422568614
       - -14.658542823364899
       - {is_charger: true, mutex: 7_k, name: 7_k}
     - - 18.111201973205482
       - -14.658542823364899
-      - {is_charger: true, mutex: 8_k, name: 8_k}
+      - {is_charger: false, mutex: 8_k, name: 8_k}
     - - 21.452363240048182
       - -1.0106760780539665
       - {mutex: 10_a, name: 10_a}
